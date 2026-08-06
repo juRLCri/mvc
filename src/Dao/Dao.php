@@ -1,6 +1,6 @@
 <?php
 namespace Dao;
-
+//singleton
 class Dao {
     private static $_conn = null;
 

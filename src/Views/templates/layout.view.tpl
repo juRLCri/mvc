@@ -38,12 +38,12 @@
       </ul>
     </nav>
   </header>
-    <main class="site-main">
+  <main class="site-main">
     <div class="page-shell">
   {{{page_content}}}
-  </div>
+    </div>
   </main>
-   <footer class="site-footer">
+  <footer class="site-footer">
     <div class="page-shell footer-shell">Todos los Derechos Reservados {{~CURRENT_YEAR}} &copy;</div>
   </footer>
   {{foreach EndScripts}}
